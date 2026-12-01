@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-script: 'Pinyon Script', cursive;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #28080d;
+    color: #5a1824;
+    font-family: var(--font-serif);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-calligraphy {
+  font-family: var(--font-script);
+}
+
+/* Tactile cotton linen paper texture matching handmade stationery */
+.linen-paper {
+  background-color: #f2ece2;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(130, 108, 92, 0.035) 0px,
+      rgba(130, 108, 92, 0.035) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(130, 108, 92, 0.03) 0px,
+      rgba(130, 108, 92, 0.03) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    radial-gradient(ellipse at 50% 25%, rgba(255, 252, 247, 0.72) 0%, rgba(235, 226, 212, 0.45) 100%);
+}
+
+/* Subtle embossed burgundy envelope paper grain */
+.burgundy-paper {
+  background-color: #4f1721;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 220, 225, 0.02) 0px,
+      rgba(255, 220, 225, 0.02) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.04) 0px,
+      rgba(0, 0, 0, 0.04) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    radial-gradient(circle at 30% 25%, rgba(128, 42, 56, 0.45) 0%, rgba(44, 10, 16, 0.85) 100%);
+}
+
+/* Deckle-edge paper subtle organic border via SVG filter */
+.deckle-sheet {
+  box-shadow:
+    0 24px 64px -12px rgba(10, 2, 4, 0.75),
+    0 4px 18px rgba(18, 4, 7, 0.45),
+    inset 0 0 40px rgba(168, 146, 124, 0.14);
+}

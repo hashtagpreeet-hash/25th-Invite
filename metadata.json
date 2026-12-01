@@ -1,0 +1,6 @@
+{
+  "name": "Adele & Oliver — Wedding Invitation",
+  "description": "Interactive digital wedding invitation for Adele & Oliver with a gold wax-seal envelope reveal and scroll-choreographed stationery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
